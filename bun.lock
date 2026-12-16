@@ -6,7 +6,7 @@
       "name": "platen-ui",
       "dependencies": {
         "@base-ui/react": "^1.9.0",
-        "lucide-react": "^1.92.0",
+        "lucide-react": "^1.93.0",
       },
       "devDependencies": {
         "@changesets/changelog-github": "^2.0.1",
@@ -1037,7 +1037,7 @@
 
     "lru-cache": ["lru-cache@10.4.3", "", {}, "sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ=="],
 
-    "lucide-react": ["lucide-react@1.92.0", "", { "peerDependencies": { "@types/react": "*", "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-132BJrvYBJKRNpi7NKbtgc/Lop5ZUIHf4QgbAObkyl3BJm14dozoOuTwxqjOitOqmaPL826wo3705qgeJmbiDQ=="],
+    "lucide-react": ["lucide-react@1.93.0", "", { "peerDependencies": { "@types/react": "*", "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-/G3G0jHhAYLAvx693YoDupWHSZlheTIF66t25dnhxi8vfd2DrT6DcsuF1toZyst6iQLLGDp15Q6PKDb7tdwoyQ=="],
 
     "magic-string": ["magic-string@0.30.21", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.5" } }, "sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ=="],
 
